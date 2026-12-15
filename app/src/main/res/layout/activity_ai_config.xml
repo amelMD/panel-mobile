@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootAi"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EEF1F5">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="#1976D2" android:paddingHorizontal="8dp">
+        <Button android:id="@+id/btnAiBack" android:layout_width="44dp"
+            android:layout_height="38dp" android:text="←" android:textSize="15sp" />
+        <TextView android:id="@+id/tvAiTitle" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:paddingHorizontal="8dp" android:textColor="#FFFFFF"
+            android:textSize="15sp" android:textStyle="bold"
+            android:singleLine="true" android:ellipsize="end"
+            android:text="Bantu Konfigurasi" />
+        <Button android:id="@+id/btnAiSettings" android:layout_width="wrap_content"
+            android:layout_height="38dp" android:text="⚙" android:textSize="15sp" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:padding="12dp">
+
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="1. Pilih jenis server" android:textStyle="bold"
+                android:textColor="#37474F" android:textSize="13sp" />
+
+            <Spinner android:id="@+id/spGame" android:layout_width="match_parent"
+                android:layout_height="48dp" android:layout_marginTop="4dp"
+                android:background="@android:color/white" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="2. File yang mau dibuat"
+                android:textStyle="bold" android:textColor="#37474F" android:textSize="13sp" />
+
+            <EditText android:id="@+id/etTargetFile" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:background="@android:color/white" android:padding="12dp"
+                android:textSize="13sp" android:inputType="text"
+                android:text="server.properties" />
+
+            <Button android:id="@+id/btnAiRead" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                android:text="PILIH &amp; BACA FILE DARI SERVER" android:textSize="12sp" />
+
+            <TextView android:id="@+id/tvAiContext" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:textSize="11sp" android:textColor="#757575"
+                android:text="Isi file belum dibaca. AI akan menebak dari nol." />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="3. Kebutuhan kamu"
+                android:textStyle="bold" android:textColor="#37474F" android:textSize="13sp" />
+
+            <EditText android:id="@+id/etAiPrompt" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:background="@android:color/white" android:padding="12dp"
+                android:textSize="13sp" android:inputType="textMultiLine"
+                android:minLines="3" android:gravity="top"
+                android:hint="contoh: server untuk 20 pemain, vanilla survival, render jarak 10, anti-crash" />
+
+            <Button android:id="@+id/btnAiGenerate" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:text="BUATKAN KONFIGURASI" />
+
+            <ProgressBar android:id="@+id/progressAi" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_gravity="center"
+                android:layout_marginTop="8dp" android:visibility="gone" />
+
+            <TextView android:id="@+id/tvAiStatus" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                android:textSize="12sp" android:textColor="#757575" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="Hasil (bisa diedit)"
+                android:textStyle="bold" android:textColor="#37474F" android:textSize="13sp" />
+
+            <EditText android:id="@+id/etAiResult" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:background="#212A2F" android:textColor="#E0E0E0"
+                android:fontFamily="monospace" android:textSize="11sp"
+                android:padding="12dp" android:inputType="textMultiLine"
+                android:minLines="8" android:gravity="top"
+                android:hint="hasil akan muncul di sini" />
+
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+                <Button android:id="@+id/btnAiSave" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="SIMPAN KE SERVER" />
+                <Button android:id="@+id/btnAiCopy" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="6dp" android:text="SALIN" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:textSize="11sp"
+                android:textColor="#90A4AE"
+                android:text="Hasil AI bisa salah. Periksa dulu sebelum disimpan — file lama akan ditimpa." />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

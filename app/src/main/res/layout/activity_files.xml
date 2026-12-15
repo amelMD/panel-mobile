@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#EEF1F5">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="#1976D2" android:paddingHorizontal="8dp">
+        <Button android:id="@+id/btnUp" android:layout_width="44dp"
+            android:layout_height="38dp" android:text="←" android:textSize="15sp" />
+        <TextView android:id="@+id/tvPath" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:paddingHorizontal="8dp" android:textColor="#FFFFFF"
+            android:textSize="13sp" android:singleLine="true"
+            android:ellipsize="start" android:text="/" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/layNormal" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:background="#1976D2" android:paddingHorizontal="8dp"
+        android:paddingBottom="8dp">
+        <Button android:id="@+id/btnNewFolder" android:layout_width="0dp"
+            android:layout_height="38dp" android:layout_weight="1"
+            android:text="+ FOLDER" android:textSize="10sp" />
+        <Button android:id="@+id/btnNewFile" android:layout_width="0dp"
+            android:layout_height="38dp" android:layout_weight="1"
+            android:text="+ FILE" android:textSize="10sp" />
+        <Button android:id="@+id/btnUpload" android:layout_width="0dp"
+            android:layout_height="38dp" android:layout_weight="1"
+            android:text="UPLOAD" android:textSize="10sp" />
+        <Button android:id="@+id/btnSelect" android:layout_width="0dp"
+            android:layout_height="38dp" android:layout_weight="1"
+            android:text="PILIH" android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/laySelect" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"
+        android:background="#0D47A1" android:paddingHorizontal="8dp"
+        android:paddingBottom="8dp" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnArchive" android:layout_width="0dp"
+                android:layout_height="38dp" android:layout_weight="1"
+                android:text="ARSIPKAN" android:textSize="10sp" />
+            <Button android:id="@+id/btnDownloadSel" android:layout_width="0dp"
+                android:layout_height="38dp" android:layout_weight="1"
+                android:text="UNDUH" android:textSize="10sp" />
+            <Button android:id="@+id/btnMoveSel" android:layout_width="0dp"
+                android:layout_height="38dp" android:layout_weight="1"
+                android:text="PINDAH" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnDeleteSel" android:layout_width="0dp"
+                android:layout_height="38dp" android:layout_weight="1"
+                android:text="HAPUS" android:textSize="10sp"
+                android:textColor="#D32F2F" />
+            <Button android:id="@+id/btnSelectAll" android:layout_width="0dp"
+                android:layout_height="38dp" android:layout_weight="1"
+                android:text="PILIH SEMUA" android:textSize="10sp" />
+            <Button android:id="@+id/btnCancelSelect" android:layout_width="0dp"
+                android:layout_height="38dp" android:layout_weight="1"
+                android:text="BATAL" android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/layPaste" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:background="#1B5E20" android:paddingHorizontal="8dp"
+        android:paddingBottom="8dp" android:visibility="gone">
+        <Button android:id="@+id/btnPaste" android:layout_width="0dp"
+            android:layout_height="38dp" android:layout_weight="2"
+            android:text="TEMPEL DI SINI" android:textSize="10sp" />
+        <Button android:id="@+id/btnCancelMove" android:layout_width="0dp"
+            android:layout_height="38dp" android:layout_weight="1"
+            android:text="BATALKAN" android:textSize="10sp" />
+    </LinearLayout>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv"
+            android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="center" />
+        <TextView android:id="@+id/tvEmpty" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="center"
+            android:text="Folder kosong" android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootAiSettings"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EEF1F5">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="#1976D2" android:paddingHorizontal="8dp">
+        <Button android:id="@+id/btnSetBack" android:layout_width="44dp"
+            android:layout_height="38dp" android:text="←" android:textSize="15sp" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:paddingHorizontal="8dp"
+            android:text="Pengaturan AI" android:textColor="#FFFFFF"
+            android:textSize="15sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:padding="12dp">
+
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Base URL" android:textStyle="bold"
+                android:textColor="#37474F" android:textSize="13sp" />
+            <EditText android:id="@+id/etAiBase" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:background="@android:color/white" android:padding="12dp"
+                android:textSize="13sp" android:inputType="textUri" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="API Key"
+                android:textStyle="bold" android:textColor="#37474F" android:textSize="13sp" />
+            <EditText android:id="@+id/etAiKey" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:background="@android:color/white" android:padding="12dp"
+                android:textSize="13sp" android:inputType="textPassword" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="Model"
+                android:textStyle="bold" android:textColor="#37474F" android:textSize="13sp" />
+            <EditText android:id="@+id/etAiModel" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:background="@android:color/white" android:padding="12dp"
+                android:textSize="13sp" android:inputType="text" />
+
+            <Button android:id="@+id/btnAiTest" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:text="TES KONEKSI" />
+
+            <Button android:id="@+id/btnAiSaveSettings" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                android:text="SIMPAN" />
+
+            <TextView android:id="@+id/tvAiSettingsStatus" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:textSize="12sp" android:textColor="#757575" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="18dp" android:textSize="11sp"
+                android:textColor="#90A4AE"
+                android:text="Base URL contoh:\n• Groq — https://api.groq.com/openai/\n• OpenAI — https://api.openai.com/\n• DeepSeek — https://api.deepseek.com/\n• OpenRouter — https://openrouter.ai/api/\n\nFormat API mengikuti chat/completions gaya OpenAI, jadi penyedia mana pun yang kompatibel bisa dipakai." />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

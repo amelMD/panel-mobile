@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvRes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="12dp"
+            android:textColor="#555555"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnStart" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Start" android:textSize="12sp" />
+            <Button android:id="@+id/btnRestart" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Restart" android:textSize="12sp" />
+            <Button android:id="@+id/btnStop" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Stop" android:textSize="12sp" />
+            <Button android:id="@+id/btnKill" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Kill" android:textSize="12sp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etCommand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@android:color/white"
+            android:hint="Kirim perintah console..."
+            android:imeOptions="actionSend"
+            android:inputType="text"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="KIRIM PERINTAH" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:text="MENU SERVER"
+            android:textStyle="bold" />
+
+         <Button android:id="@+id/btnConsole" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="CONSOLE / LOG LIVE" />
+
+        <Button android:id="@+id/btnFiles" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="File Manager" />
+        <Button android:id="@+id/btnBackups" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Backups" />
+        <Button android:id="@+id/btnDatabases" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Databases" />
+        <Button android:id="@+id/btnSubusers" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Subusers" />
+        <Button android:id="@+id/btnSchedules" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Schedules" />
+        <Button android:id="@+id/btnNetwork" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Network Allocations" />
+        <Button android:id="@+id/btnStartup" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Startup dan Variables" />
+        <Button android:id="@+id/btnAiConfig" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Bantu Konfigurasi (AI)" />
+    </LinearLayout>
+</ScrollView>

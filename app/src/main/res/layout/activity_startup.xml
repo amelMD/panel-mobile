@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#EEF1F5">
+
+    <TextView android:layout_width="match_parent" android:layout_height="56dp"
+        android:background="#1976D2" android:gravity="center_vertical"
+        android:paddingHorizontal="16dp" android:text="Startup &amp; Variables"
+        android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="12dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="#FFFFFF" android:padding="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="STARTUP COMMAND" android:textStyle="bold"
+                    android:textColor="#37474F" android:textSize="13sp" />
+                <TextView android:id="@+id/tvStartupCmd" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:background="#263238" android:textColor="#E0E0E0"
+                    android:fontFamily="monospace" android:textSize="11sp"
+                    android:padding="10dp" android:textIsSelectable="true" android:text="-" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="#FFFFFF"
+                android:padding="12dp" android:layout_marginTop="10dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="DOCKER IMAGE" android:textStyle="bold"
+                    android:textColor="#37474F" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDockerImage" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                    android:textColor="#1976D2" android:textSize="13sp" android:text="-" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Variables" android:textStyle="bold"
+                android:textColor="#263238" android:textSize="18sp"
+                android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+
+            <LinearLayout android:id="@+id/containerVariables"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
